@@ -89,3 +89,9 @@ class Bb(models.Model):  # название базы данных или "мод
     class Meta:
         verbose_name = 'advert'
         ordering = ['-published']
+
+
+
+
+
+
